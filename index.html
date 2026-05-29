@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios PHP</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Painel PHP</h1>
+        </header>
+
+        <main class="grid">
+            <!-- Exercício 1 -->
+            <section class="card">
+                <h2><span>01</span> Tabuada</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="1">
+                    <div class="input-group">
+                        <input type="number" name="num_tabuada" placeholder="Número" required>
+                    </div>
+                    <button type="submit">Gerar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 2 -->
+            <section class="card">
+                <h2><span>02</span> Desconto</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="2">
+                    <div class="row-inputs">
+                        <input type="number" step="0.01" name="preco" placeholder="Preço (R$)" required>
+                        <input type="number" step="0.1" name="desconto" placeholder="Desconto (%)" required>
+                    </div>
+                    <button type="submit">Calcular</button>
+                </form>
+            </section>
+
+            <!-- Exercício 3 -->
+            <section class="card">
+                <h2><span>03</span> Média Escolar (5.0)</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="3">
+                    <div class="row-inputs">
+                        <input type="number" step="0.1" min="1" max="10" name="n1" placeholder="N1" required>
+                        <input type="number" step="0.1" min="1" max="10" name="n2" placeholder="N2" required>
+                        <input type="number" step="0.1" min="1" max="10" name="n3" placeholder="N3" required>
+                        <input type="number" step="0.1" min="1" max="10" name="n4" placeholder="N4" required>
+                    </div>
+                    <button type="submit">Avaliar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 5 -->
+            <section class="card">
+                <h2><span>05</span> Soma dos Quadrados</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="5">
+                    <div class="row-inputs">
+                        <input type="number" name="q1" placeholder="N1" required>
+                        <input type="number" name="q2" placeholder="N2" required>
+                        <input type="number" name="q3" placeholder="N3" required>
+                    </div>
+                    <button type="submit">Calcular</button>
+                </form>
+            </section>
+
+            <!-- Exercício 6 -->
+            <section class="card">
+                <h2><span>06</span> Salário Líquido</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="6">
+                    <div class="input-group">
+                        <input type="number" step="0.01" name="salario_bruto" placeholder="Salário Bruto (R$)" required>
+                    </div>
+                    <button type="submit">Calcular</button>
+                </form>
+            </section>
+
+            <!-- Exercício 7 -->
+            <section class="card">
+                <h2><span>07</span> Média Completa</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="7">
+                    <div class="row-inputs">
+                        <input type="number" step="0.1" name="nota1" placeholder="N1" required>
+                        <input type="number" step="0.1" name="nota2" placeholder="N2" required>
+                        <input type="number" step="0.1" name="nota3" placeholder="N3" required>
+                        <input type="number" step="0.1" name="nota4" placeholder="N4" required>
+                    </div>
+                    <button type="submit">Analisar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 8 -->
+            <section class="card">
+                <h2><span>08</span> Maior e Menor</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="8">
+                    <div class="row-inputs">
+                        <input type="number" name="num1" placeholder="N1" required>
+                        <input type="number" name="num2" placeholder="N2" required>
+                        <input type="number" name="num3" placeholder="N3" required>
+                    </div>
+                    <button type="submit">Verificar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 9 -->
+            <section class="card">
+                <h2><span>09</span> Soma de Ímpares</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="9">
+                    <div class="row-inputs">
+                        <input type="number" name="inicio_soma" placeholder="Início" required>
+                        <input type="number" name="fim_soma" placeholder="Fim" required>
+                    </div>
+                    <button type="submit">Somar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 10 -->
+            <section class="card">
+                <h2><span>10</span> Par ou Ímpar</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="10">
+                    <div class="input-group">
+                        <input type="number" name="num_par_impar" placeholder="Digite o número" required>
+                    </div>
+                    <button type="submit">Verificar</button>
+                </form>
+            </section>
+
+            <!-- Exercício 11 -->
+            <section class="card">
+                <h2><span>11</span> Calculadora</h2>
+                <form action="processa.php" method="POST">
+                    <input type="hidden" name="exercicio" value="11">
+                    <div class="row-inputs">
+                        <input type="number" step="any" name="calc_v1" placeholder="V1" style="flex: 2;" required>
+                        <select name="operador" style="flex: 1.2;" required>
+                            <option value="+">+</option>
+                            <option value="-">-</option>
+                            <option value="*">×</option>
+                            <option value="/">÷</option>
+                        </select>
+                        <input type="number" step="any" name="calc_v2" placeholder="V2" style="flex: 2;" required>
+                    </div>
+                    <button type="submit">Calcular</button>
+                </form>
+            </section>
+        </main>
+    </div>
+</body>
+</html>
